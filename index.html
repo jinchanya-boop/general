@@ -115,10 +115,28 @@
       animation: pulse-animation 2s infinite ease-in-out;
     }
 
-    .card-green-featured {
-      background: linear-gradient(135deg, #e8f8f0 0%, #a5e8c3 100%);
-      border: 2px solid #4caf78;
+    .card-hot-featured {
+      background: linear-gradient(135deg, #e0f7fa 0%, #80deea 100%);
+      border: 2px solid #26c6da;
       animation: pulse-animation 2s infinite ease-in-out;
+    }
+
+    @keyframes hot-glow {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(255, 61, 0, 0.6); }
+      50%      { box-shadow: 0 0 0 6px rgba(255, 61, 0, 0); }
+    }
+
+    .badge-hot {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      background: linear-gradient(135deg, #ff1744 0%, #ff9100 100%);
+      color: white;
+      font-size: 0.75rem;
+      padding: 3px 10px;
+      border-radius: 20px;
+      font-weight: bold;
+      animation: hot-glow 1.5s infinite;
     }
 
     .badge-new {
@@ -288,23 +306,17 @@
       <div class="card-subtitle">✨ ติดตั้งแอปพลิเคชัน ✨</div>
     </a>
 
-    <!-- 2. ระบบงานสิ่งแวดล้อม (Featured) -->
-    <a href="https://envi.saschool.ac.th/public/login" class="card-link card-green-featured" target="_blank">
-      <span class="badge-new">New</span>
-      <div class="card-icon">🌱</div>
-      <h3 class="card-title">ระบบงานสิ่งแวดล้อม</h3>
+    <!-- 2. ระบบบันทึกเวรประจำวัน (Featured - Hot) -->
+    <a href="https://daily-schedule-a4ea3.web.app/" class="card-link card-hot-featured" target="_blank">
+      <span class="badge-hot">🔥 Hot</span>
+      <div class="card-icon">📋</div>
+      <h3 class="card-title">ระบบบันทึกเวรประจำวัน</h3>
     </a>
 
     <!-- 3. ระบบขอเลขที่บันทึกข้อความ -->
     <a href="https://jinchanya-boop.github.io/memo/" class="card-link card-4" target="_blank">
       <div class="card-icon">🔢</div>
       <h3 class="card-title">ระบบขอเลขที่บันทึกข้อความ</h3>
-    </a>
-
-    <!-- 4. ระบบบันทึกเวรประจำวัน -->
-    <a href="https://daily-schedule-a4ea3.web.app/" class="card-link" style="background-color: #E0F7FA;" target="_blank">
-      <div class="card-icon">📋</div>
-      <h3 class="card-title">ระบบบันทึกเวรประจำวัน</h3>
     </a>
 
     <!-- 5. ระบบกิจกรรมโฮมรูม -->
